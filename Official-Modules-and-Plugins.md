@@ -13,3 +13,4 @@ An official Extension meets certain requirements some required some optional
   - APL Apache Public License v2
   - MIT 
   - MBSD Modified BSD
+  - Indis Development License (Open or Commercial) 
