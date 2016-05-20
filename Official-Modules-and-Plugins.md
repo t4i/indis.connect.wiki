@@ -2,7 +2,7 @@
 An official Extension meets certain requirements some required some optional
 
 ### Why become an official Extension
-- Becoming an Official Extension allows listing in the Directory
+- Required to be included in the upcoming App Store
 - The use of the word Official to describe your extension
 - Consideration of the impact on your extension with core changes
 
